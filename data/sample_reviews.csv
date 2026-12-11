@@ -1,0 +1,21 @@
+review_id,product_id,rating,review_text,data_label
+DEMO-001,BAG-001,5,Looks gorgeous and the fur is very soft. Great for parties.,DEMONSTRATION DATA - not real customer reviews
+DEMO-002,BAG-001,4,"Stylish bag and nice size, but the strap feels a bit flimsy.",DEMONSTRATION DATA - not real customer reviews
+DEMO-003,BAG-001,2,The fur started shedding after a week. Poor quality for the price.,DEMONSTRATION DATA - not real customer reviews
+DEMO-004,BAG-001,5,"Love the design, perfect for evenings out.",DEMONSTRATION DATA - not real customer reviews
+DEMO-005,BAG-001,3,Pretty design. However it is not very durable.,DEMONSTRATION DATA - not real customer reviews
+DEMO-006,BAG-001,4,Lightweight and comfortable to carry. Worth the money.,DEMONSTRATION DATA - not real customer reviews
+DEMO-007,BAG-002,5,"Sturdy canvas, strong stitching and very spacious.",DEMONSTRATION DATA - not real customer reviews
+DEMO-008,BAG-002,4,Good quality and looks classy. Handles are a little stiff.,DEMONSTRATION DATA - not real customer reviews
+DEMO-009,BAG-002,5,"Excellent value, I use it daily and it has lasted well.",DEMONSTRATION DATA - not real customer reviews
+DEMO-010,BAG-002,3,Nice colour but the zip broke after two months.,DEMONSTRATION DATA - not real customer reviews
+DEMO-011,BAG-002,4,Comfortable on the shoulder and lightweight.,DEMONSTRATION DATA - not real customer reviews
+DEMO-012,SHO-001,4,"Comfortable and lightweight, great for daily wear.",DEMONSTRATION DATA - not real customer reviews
+DEMO-013,SHO-001,2,Sole tore after a month. Not durable at all.,DEMONSTRATION DATA - not real customer reviews
+DEMO-014,SHO-001,5,Perfect fit and looks stylish. Worth the price.,DEMONSTRATION DATA - not real customer reviews
+DEMO-015,SHO-001,3,Looks nice but a bit tight at first.,DEMONSTRATION DATA - not real customer reviews
+DEMO-016,SHO-001,4,Good quality material and very comfy.,DEMONSTRATION DATA - not real customer reviews
+DEMO-017,ELE-001,5,Sound quality is excellent and the battery is great.,DEMONSTRATION DATA - not real customer reviews
+DEMO-018,ELE-001,3,Good sound but the fit is loose and uncomfortable.,DEMONSTRATION DATA - not real customer reviews
+DEMO-019,ELE-001,4,Solid build and lovely design. Recommended.,DEMONSTRATION DATA - not real customer reviews
+DEMO-020,ELE-001,2,Stopped working after a few weeks. Faulty and disappointing.,DEMONSTRATION DATA - not real customer reviews
